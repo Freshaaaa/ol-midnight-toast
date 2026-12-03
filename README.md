@@ -4,4 +4,4 @@
 
 ## How it works
 
-`main.py` writes the recipe to `/output/entry.txt`. The program is deterministic and offline; the text is a single recipe inside the competition's character gate. One slice of bread, four ordinary pantry ingredients: butter, honey, chilli flakes, flaky salt.
+`main.py` writes the recipe to `/output/entry.txt`. The program is deterministic and offline; the text is a single recipe inside the competition's character gate. One slice of bread, four ordinary pantry ingredients: butter, honey, chilli flakes, flaky salt. The slow burn at the end is the signature.
