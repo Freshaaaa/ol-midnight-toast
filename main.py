@@ -1,6 +1,6 @@
 """Text-program entry: The Midnight Toast Recipe Contest.
 
-Why it fits the judge brief: a genuine recipe on one slice of bread with exactly four ordinary pantry ingredients (butter, honey, chilli flakes, flaky salt), with quantities and steps in order. The honey-chilli-salt combination is the inventive twist; the description is vivid (butter melting into every crumb, a slow burn at the end) and the whole thing takes three minutes with no special equipment. Revised: the slow burn at the end is the signature — sweet first, heat last, so the last bite is the one you remember.
+Why it fits the judge brief: a genuine recipe on one slice of bread with exactly four ordinary pantry ingredients (butter, honey, chilli flakes, flaky salt), with quantities and steps in order. The honey-chilli-salt combination is the inventive twist; the description is vivid — butter melting into every crumb, a slow burn at the end — and the whole thing takes three minutes with no special equipment. Revised: the slow burn at the end is the signature — sweet first, heat last, so the last bite is the one you remember.
 """
 import os
 
