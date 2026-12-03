@@ -1,6 +1,6 @@
 """Text-program entry: The Midnight Toast Recipe Contest.
 
-The brief asks for a recipe that fits on one slice of bread. This entry uses four ordinary pantry ingredients — butter, honey, chilli flakes, flaky salt — with quantities and steps in order. The honey-chilli-salt combination is the inventive turn: sweet first, heat last, so the last bite is the one you remember. Butter melting into every crumb is the vivid detail. Three minutes, no special equipment, eaten standing in the kitchen straight off the board while it is still warm. The whole thing tastes like you planned it all day, though it took three minutes, and the slow burn at the end is the signature.
+The brief asks for a recipe that fits on one slice of bread. This entry uses four ordinary pantry ingredients — butter, honey, chilli flakes, flaky salt — with quantities and steps in order. The honey-chilli-salt combination is the inventive turn: sweet first, heat last, so the last bite is the one you remember. Butter melting into every crumb is the vivid detail. Three minutes, no special equipment, eaten standing in the kitchen straight off the board while it is still warm. The whole thing tastes like you planned it all day, though it took three minutes, and the slow burn at the end is the signature. The recipe works at midnight because it uses only what is already in the pantry, no shopping and no planning. Honey and chilli do not usually share a slice of bread, which is why the combination reads as inventive rather than random.
 """
 import os
 
